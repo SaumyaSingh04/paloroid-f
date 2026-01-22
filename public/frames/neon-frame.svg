@@ -1,0 +1,30 @@
+<svg width="400" height="500" viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge> 
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="neonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e293b;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Outer frame -->
+  <rect x="0" y="0" width="400" height="500" fill="url(#neonGrad)" rx="4"/>
+  
+  <!-- Neon border -->
+  <rect x="5" y="5" width="390" height="490" fill="none" stroke="#06b6d4" stroke-width="3" rx="2" filter="url(#glow)"/>
+  
+  <!-- Inner photo area (transparent) -->
+  <rect x="20" y="20" width="360" height="360" fill="transparent"/>
+  
+  <!-- Caption area -->
+  <rect x="20" y="380" width="360" height="100" fill="url(#neonGrad)"/>
+  
+  <!-- Additional glow effect -->
+  <rect x="10" y="10" width="380" height="480" fill="none" stroke="#67e8f9" stroke-width="1" rx="1" opacity="0.5"/>
+</svg>

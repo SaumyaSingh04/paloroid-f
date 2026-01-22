@@ -1,0 +1,30 @@
+<svg width="400" height="500" viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg">
+  <!-- Vintage cream background with texture -->
+  <defs>
+    <pattern id="vintageTexture" patternUnits="userSpaceOnUse" width="4" height="4">
+      <rect width="4" height="4" fill="#fffbeb"/>
+      <circle cx="2" cy="2" r="0.5" fill="#fef3c7" opacity="0.3"/>
+    </pattern>
+    <filter id="vintageShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="3" dy="5" stdDeviation="4" flood-color="#92400e" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  
+  <!-- Outer vintage border -->
+  <rect x="0" y="0" width="400" height="500" fill="url(#vintageTexture)" stroke="#d97706" stroke-width="3"/>
+  
+  <!-- Inner photo area (transparent) -->
+  <rect x="25" y="25" width="350" height="350" fill="transparent"/>
+  
+  <!-- Caption area with vintage styling -->
+  <rect x="25" y="375" width="350" height="100" fill="#fffbeb"/>
+  
+  <!-- Decorative corners -->
+  <path d="M 15 15 L 35 15 L 35 25 L 25 25 L 25 35 L 15 35 Z" fill="#d97706" opacity="0.6"/>
+  <path d="M 385 15 L 365 15 L 365 25 L 375 25 L 375 35 L 385 35 Z" fill="#d97706" opacity="0.6"/>
+  <path d="M 15 485 L 35 485 L 35 475 L 25 475 L 25 465 L 15 465 Z" fill="#d97706" opacity="0.6"/>
+  <path d="M 385 485 L 365 485 L 365 475 L 375 475 L 375 465 L 385 465 Z" fill="#d97706" opacity="0.6"/>
+  
+  <!-- Apply shadow to the frame -->
+  <rect x="0" y="0" width="400" height="500" fill="none" stroke="#d97706" stroke-width="8" filter="url(#vintageShadow)"/>
+</svg>
